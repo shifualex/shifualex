@@ -8,7 +8,7 @@ Open-source formulas, spreadsheets, zero-dependency Python scripts, and AI Agent
 
 Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slow inventory turnover, and one-time cold traffic quietly drain net cash. This repository puts the operating formulas, weekly checklists, and repeatable workflows on the table so every dollar can be checked with a calculator before it is committed.
 
-> **Start Here**: Follow the **[Step-by-Step Workflow Guide](guides/step-by-step-guide.md)** — a 4-step runnable sequence (`Input -> Command/Tool -> Output -> Next file`) covering VOC & listing AI Skills, unit-economics & breakeven math, CPC & search-term triage, and weekly review + 12-month repeat cohorts.
+> **Start Here**: Follow the **[2027 Ecommerce Operations Step-by-Step Guide](guides/step-by-step-guide.md)** — a zero-affiliate-link, AI-native workflow (`Goal -> Inputs -> Command/Tool/Skill -> Output -> Next File`) covering **Product Research -> Unit Economics & Sourcing Check -> Product Launch & PPC Triage -> Ongoing Operations & Repeat Cashflow -> Best Ecommerce Tools 2027**.
 
 ---
 
@@ -16,7 +16,7 @@ Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slo
 
 | Module | Path | What Problem It Solves | Quick Start |
 | :--- | :--- | :--- | :--- |
-| **0. Workflow Guide** | [`guides/`](guides/) | 4-step runnable workflow (`Input -> Command/Tool -> Output`) chaining the CLI scripts, AI Skills, and CSV templates. | Open [`step-by-step-guide.md`](guides/step-by-step-guide.md) |
+| **0. 2027 Operations Guide** | [`guides/`](guides/) | 4-step workflow + 2027 zero-affiliate-link tool stack (`Product Research -> Unit Economics & Sourcing -> Launch & PPC -> Ongoing Ops & Repeat`). | Open [`step-by-step-guide.md`](guides/step-by-step-guide.md) |
 | **1. Playbooks** | [`playbooks/`](playbooks/) | Replaces guesswork with verifiable formulas, leak checklists, cycle maps, and shared vocabulary. | Open [`01-clear-math-formulas.md`](playbooks/01-clear-math-formulas.md) |
 | **2. Templates** | [`templates/`](templates/) | Turns single-SKU unit economics, ad payback ledgers, and repeat cohorts into ready-to-use tables. | Open [`templates/README.md`](templates/README.md) |
 | **3. Python Scripts** | [`scripts/`](scripts/) | Runs clear-math checks and search-term stop-loss triage locally with zero API keys or dependencies. | `python3 scripts/clear_math_calc.py --help` |
@@ -32,8 +32,8 @@ shifualex/
 ├── README.zh-CN.md                            # Simplified Chinese guide (跨境老师傅)
 ├── LICENSE                                    # MIT (code & templates) + CC BY-NC-SA 4.0 (guides, playbooks & skills)
 ├── guides/
-│   ├── step-by-step-guide.md                  # Step-by-Step Workflow Guide (English)
-│   └── step-by-step-guide.zh-CN.md            # 工具箱分步实操指引（简体中文）
+│   ├── step-by-step-guide.md                  # 2027 Ecommerce Operations Step-by-Step Guide (English)
+│   └── step-by-step-guide.zh-CN.md            # 2027 跨境电商实战分步指引（简体中文）
 ├── playbooks/
 │   ├── 01-clear-math-formulas.md              # 5 Ad Clear-Math + 7 Profit-Floor Formulas (Bilingual)
 │   ├── 02-hidden-profit-leaks-checklist.md    # 8 Hidden Profit Leaks + Cash/Supply/Compliance Self-Check
