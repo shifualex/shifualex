@@ -8,12 +8,15 @@
 
 后台有单并不自动等于赚到活钱——隐性费用、无账推广、慢周转库存与一次性冷流量，常常在不经意间吃掉净现金。这个仓库把算账公式、每周体检动作和可复用的 AI 巡检规则直接摊在桌面上，方便投钱之前先用计算器验证每一笔账。
 
+> **推荐阅读入口（Start Here）**：直接按 **[《工具箱分步实操指引》](guides/step-by-step-guide.zh-CN.md)** 上手 —— 按「输入 → 命令/工具 → 输出 → 下一步文件」整理的 4 步可执行流程，串起 `clear_math_calc.py`、VOC 与页面体检 Skills、`ad_search_term_triage.py` 及周度复盘/复购模板（另有 [English Version](guides/step-by-step-guide.md)）。
+
 ---
 
 ## 核心模块总览
 
 | 模块 | 目录 | 解决什么真实卡点 | 3 秒上手 |
 | :--- | :--- | :--- | :--- |
+| **0. 分步实操指引** | [`guides/`](guides/) | 4 步可执行工作流（输入 → 命令/工具 → 输出），直接串起本地脚本、AI Skills 与表格模板。 | 打开 [`step-by-step-guide.zh-CN.md`](guides/step-by-step-guide.zh-CN.md) |
 | **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 用可复算的公式、8 暗坑体检表、周期飞轮图与术语表，替代凭感觉拍脑袋。 | 打开 [`01-clear-math-formulas.md`](playbooks/01-clear-math-formulas.md) |
 | **2. 经营分析表格模板** | [`templates/`](templates/) | 直接套用单品年度运营 8 表样板、含税盈亏与广告“借—还”台账、12 个月复购追踪表。 | 打开 [`templates/README.md`](templates/README.md) |
 | **3. 轻量本地脚本** | [`scripts/`](scripts/) | 零第三方依赖、不连任何店铺 API，一键算 5 条明白账公式并自动分流搜索词 CSV。 | `python3 scripts/clear_math_calc.py --help` |
@@ -27,7 +30,10 @@
 shifualex/
 ├── README.md                                  # 英文主门面
 ├── README.zh-CN.md                            # 简体中文门面（当前文档）
-├── LICENSE                                    # 代码与模板 MIT；方法论与 Skills 采用 CC BY-NC-SA 4.0
+├── LICENSE                                    # 代码与模板 MIT；指南、方法论与 Skills 采用 CC BY-NC-SA 4.0
+├── guides/
+│   ├── step-by-step-guide.md                  # Step-by-Step Workflow Guide（英文版）
+│   └── step-by-step-guide.zh-CN.md            # 工具箱分步实操指引（简体中文版）
 ├── playbooks/
 │   ├── 01-clear-math-formulas.md              # 5 条广告明白账公式 + 7 条盈亏底线公式（中英对照）
 │   ├── 02-hidden-profit-leaks-checklist.md    # 8 个隐藏利润暗坑 + 现金流/供应链/合规自查清单
@@ -114,6 +120,6 @@ python3 -m unittest discover -s scripts/tests -v
 ## 开源协议
 
 - `scripts/` 与 `templates/`：**MIT License**（可自由用于自身业务与二次开发）
-- `playbooks/` 与 `skills/`：**CC BY-NC-SA 4.0**（允许学习、署名分享与自用，禁止未经授权的商业搬运与打包售卖）
+- `guides/`、`playbooks/` 与 `skills/`：**CC BY-NC-SA 4.0**（允许学习、署名分享与自用，禁止未经授权的商业搬运与打包售卖）
 
 完整条款见 [`LICENSE`](LICENSE)。
