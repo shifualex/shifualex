@@ -4,6 +4,8 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+Official open-source companion toolkit for *No Repeat, No Profit.* and [shifualex.com](https://shifualex.com).
+
 Open-source formulas, spreadsheets, zero-dependency Python scripts, and AI Agent Skills that turn ecommerce unit economics, ad diagnostics, and weekly checks into clear, verifiable math.
 
 Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slow inventory turnover, and one-time cold traffic quietly drain net cash. This repository puts the operating formulas, weekly checklists, and repeatable workflows on the table so every dollar can be checked with a calculator before it is committed.
@@ -111,9 +113,13 @@ Each folder under [`skills/`](skills/) contains a standalone `SKILL.md` with cle
 
 ## Further Reading & Tools
 
-- **Interactive Clear-Math Calculators & Guides**: [shifualex.com](https://shifualex.com)
-- **Companion Book (English, Amazon KDP)**: *No Repeat, No Profit.* — full operating playbook covering the Four-Cycle Map, Ranking Flywheel, repeat product architecture, and lean one-person brand execution.
-- **Companion Books (Chinese)**: 《复购为王》 (Strategy & Growth) and 《盈利为本》 (Unit Economics, Cashflow & Margin Defense).
+| Resource | Role | What You Get |
+| :--- | :--- | :--- |
+| **This Open-Source Repo (Free)** | Execution tools | Runnable Python scripts, CSV/Excel ledgers, AI Agent skills, and formula quick-references. |
+| **Companion Books** | Full framework | Full reasoning, 69 charts, and end-to-end case studies (*No Repeat, No Profit.* in English; 《复购为王》 + 《盈利为本》 in Chinese). |
+
+- **Online Calculators & Book Hub**: [shifualex.com](https://shifualex.com)
+- **X / Twitter**: [@shifualexxu](https://x.com/shifualexxu)
 
 ## License
 

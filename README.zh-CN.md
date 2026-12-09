@@ -4,6 +4,8 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+《复购为王》《盈利为本》官方开源伴生工具箱 · 配套在线工具与直链下载见 [shifualex.com](https://shifualex.com)。
+
 一套开源经营明白账工具箱：包含可复算公式手册、分析表格、纯本地零依赖 Python 脚本与通用 AI Agent Skills，把电商算账、排查与日常巡检变成清晰、可复用的工具。
 
 后台有单并不自动等于赚到活钱——隐性费用、无账推广、慢周转库存与一次性冷流量，常常在不经意间吃掉净现金。这个仓库把算账公式、每周体检动作和可复用的 AI 巡检规则直接摊在桌面上，方便投钱之前先用计算器验证每一笔账。
@@ -111,11 +113,13 @@ python3 -m unittest discover -s scripts/tests -v
 
 ## 延伸阅读与配套资源
 
-- **在线明白账计算器与表格免翻墙直链下载**：[https://shifualex.com](https://shifualex.com)（不熟悉 Git 的朋友可直接在官网下载同款表格模板）
-- **配套中文双书（一攻一守）**：
-  - **《复购为王》**：定周期、筑底座、推势能、赢复购，把增长逻辑讲透。
-  - **《盈利为本》**：算实账、守红线、控周转、稳落袋，把利润底线守住。
-- **英文配套书（Amazon KDP）**：*No Repeat, No Profit.*
+| 资源 | 定位 | 包含内容 |
+| :--- | :--- | :--- |
+| **本开源仓库（免费）** | 执行工具箱 | 可本地运行的 Python 脚本、CSV/Excel 经营台账、AI Agent Skills 与公式速查表。 |
+| **配套图书** | 完整体系 | 完整推导逻辑、69 张图表与全链路案例（中文《复购为王》+《盈利为本》；英文 *No Repeat, No Profit.*）。 |
+
+- **在线明白账计算器、表格直链下载与图书主页**：[shifualex.com](https://shifualex.com)
+- **X / Twitter**：[@shifualexxu](https://x.com/shifualexxu)
 
 ## 开源协议
 

@@ -1,5 +1,7 @@
 # Operating Spreadsheet Templates / 经营分析表格模板说明
 
+Companion appendix templates for *No Repeat, No Profit.*, 《复购为王》, and 《盈利为本》 — free to use standalone（配套附录模板，可独立免费使用 · [shifualex.com](https://shifualex.com)）.
+
 All templates in this directory use UTF-8 CSV or standard `.xlsx` format so they open cleanly in Microsoft Excel, Google Sheets, Apple Numbers, LibreOffice Calc, or WPS Spreadsheets on any OS.
 
 > **Illustrative Model Notice / 测算示例说明**：Every pre-filled row is explicitly tagged **`Illustrative Model`** (or documented as simulated 2027 data inside the `.xlsx` workbook). Replace those rows with your own single-currency settlement figures before making live inventory or ad decisions.

@@ -29,6 +29,7 @@
   - 按优先级排序的 5 维度 VOC 报告（高频痛点、正向卖点、复购配件/耗材切口、退货归因、6–10 个高频买家问题）。
   - 只读 6 层转化体检表及 `P0` / `P1` / `P2` 修改清单。
 - **下一步文件**：将竞品证据与关键词优先级同步到 [`templates/single-sku-annual-ops-workbook/`](../templates/single-sku-annual-ops-workbook/)，随后进入第 2 步核定盈亏底线与首批风险。
+- **配套阅读**：完整方法与案例见《复购为王》第 1–7 章 / *No Repeat, No Profit.* Ch. 1–7 · [shifualex.com](https://shifualex.com)
 
 ---
 
@@ -58,6 +59,7 @@ python3 scripts/clear_math_calc.py breakeven --annual-fixed-cost 18000 --unit-gr
   - 含税全口径盈亏底线、冷启动推广借款授信上限与控量后的首批采购计划。
   - `Post-Ad Net Margin (Pre-Overhead): 16.00% [HEALTHY_PRE_OVERHEAD]` · 月保本销量 `188 units/month (~6.25/day)`。
 - **下一步文件**：带着核准后的售价、目标 ACoS 与广告授信上限进入第 3 步。
+- **配套阅读**：完整财务账本与 8 个隐性漏损见《盈利为本》第 1–5 章 · [shifualex.com](https://shifualex.com)
 
 ---
 
@@ -92,6 +94,7 @@ python3 scripts/ad_search_term_triage.py \
     - **`OBSERVE`**：不满 `7` 天、未达判死点击线、仅 1 单，或有转化但 `ACoS` 超标（自动给出目标 Max CPC 供下调竞价参考）。
   - 广告“借—还”余额登记至 [`templates/unit-economics-and-ad-loan-ledger.csv`](../templates/unit-economics-and-ad-loan-ledger.csv)。
 - **下一步文件**：用 `--output-csv` 导出分流表，送入第 4 步做周度 AI 巡检。
+- **配套阅读**：排名飞轮与广告借还账见《复购为王》第 8–12 章 & 《盈利为本》第 8 章 · [shifualex.com](https://shifualex.com)
 
 ---
 
@@ -107,6 +110,7 @@ python3 scripts/ad_search_term_triage.py \
   - 只读红黄绿周报摘要（广告后贡献毛利、0 单花费占比、库存预警）与待人工确认执行表。
   - 12 个月同批客户回本时间线、复购累计净贡献台账与单品全年经营档案。
 - **下一步文件**：按季度将复购回本与单变量实验结论反哺回第 1 步，驱动下一轮详情页迭代、产品升级或复购配件上新。
+- **配套阅读**：12 个月复购与现金流回正见《复购为王》第 14–15 章 / *No Repeat, No Profit.* Ch. 13–15 · [shifualex.com](https://shifualex.com)
 
 ---
 

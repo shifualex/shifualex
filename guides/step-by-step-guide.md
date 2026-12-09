@@ -29,6 +29,7 @@ A 2027 open-source, AI-native operations workflow replacing outdated 2018-style 
   - Ranked 5-dimension VOC report (top pain points, positive drivers, repeat-wedge accessory/consumable opportunities, return root causes, 6–10 buyer questions).
   - Read-only 6-layer conversion scorecard with `P0` / `P1` / `P2` listing fixes.
 - **Next File**: Log competitor evidence and keyword priorities in [`templates/single-sku-annual-ops-workbook/`](../templates/single-sku-annual-ops-workbook/), then verify margin and sourcing risk in Step 2.
+- **Companion reading**: Full framework & case studies in *No Repeat, No Profit.* (Ch. 1–7) · [shifualex.com](https://shifualex.com)
 
 ---
 
@@ -58,6 +59,7 @@ python3 scripts/clear_math_calc.py breakeven --annual-fixed-cost 18000 --unit-gr
   - Tax-inclusive pre-ad profit floor, Launch Ad Credit Limit, and capped first-batch PO plan.
   - `Post-Ad Net Margin (Pre-Overhead): 16.00% [HEALTHY_PRE_OVERHEAD]` · `Monthly Breakeven: 188 units/month (~6.25/day)`.
 - **Next File**: Carry verified retail price, target ACoS, and ad credit cap into Step 3.
+- **Companion reading**: Full unit-economics model & 8 hidden leaks in *Profit by Design* (《盈利为本》, Ch. 1–5) · [shifualex.com](https://shifualex.com)
 
 ---
 
@@ -92,6 +94,7 @@ python3 scripts/ad_search_term_triage.py \
     - **`OBSERVE`**: Window `< 7d`, below kill clicks, single early order, or converting with `ACoS > target-acos` (prints target Max CPC for bid trim).
   - Borrowed vs. repaid ad balance logged in [`templates/unit-economics-and-ad-loan-ledger.csv`](../templates/unit-economics-and-ad-loan-ledger.csv).
 - **Next File**: Save triage output (`--output-csv`) and pass it into Step 4 for weekly review.
+- **Companion reading**: Ranking flywheel & borrow-and-repay ad ledger in *No Repeat, No Profit.* (Ch. 8–12) · [shifualex.com](https://shifualex.com)
 
 ---
 
@@ -107,6 +110,7 @@ python3 scripts/ad_search_term_triage.py \
   - Read-only weekly traffic-light summary (`Post-Ad Contribution Margin`, `0-Order Spend Share`, stock-cover alerts) + human-approval action sheet.
   - 12-month cohort payback timeline, cumulative repeat net contribution ledger, and full-year single-SKU operating record.
 - **Next File**: Feed quarterly cohort payback and controlled experiment takeaways back into Step 1 for the next listing refresh, product upgrade, or repeat-wedge accessory launch.
+- **Companion reading**: 12-month repeat cohorts & cashflow payback in *No Repeat, No Profit.* (Ch. 13–15) · [shifualex.com](https://shifualex.com)
 
 ---
 
