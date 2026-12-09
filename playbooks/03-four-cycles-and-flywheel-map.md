@@ -111,7 +111,7 @@ In content commerce, one viral video is only a **short-lived pulse**, not durabl
 
 ---
 
-## Practical Takeaway for Small Business Owners / 给小老板的落地动作
+## Practical Next Steps / 落地自查动作
 
 1. **Audit your cycle fit first**: If you are entering a **Monetize-phase** marketplace, build a **Repeat Wedge** (consumable, refill, or compatible accessory) into your SKU selection before placing your first PO.
 2. **Fix levers in order**: Do not pour ad budget (`a`) into a broken listing (`b`) or a defective product (`c`). Use [`skills/listing-conversion-audit/SKILL.md`](../skills/listing-conversion-audit/SKILL.md) and [`skills/voc-pain-point-miner/SKILL.md`](../skills/voc-pain-point-miner/SKILL.md) first.

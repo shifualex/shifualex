@@ -4,9 +4,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-Open-source formulas, spreadsheets, zero-dependency Python scripts, and AI Agent Skills built for **small business owners, founders, aspiring entrepreneurs, and one-person ecommerce businesses**.
+Open-source formulas, spreadsheets, zero-dependency Python scripts, and AI Agent Skills that turn ecommerce unit economics, ad diagnostics, and weekly checks into clear, verifiable math.
 
-Most small ecommerce brands do not fail from lack of effort. They stall because revenue looks busy on the dashboard while hidden fees, unmeasured ad spend, slow inventory turnover, and one-time cold traffic quietly drain net cash. This repository puts the operating math, weekly checks, and repeatable workflows on the table so you can verify every dollar before you commit it.
+Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slow inventory turnover, and one-time cold traffic quietly drain net cash. This repository puts the operating formulas, weekly checklists, and repeatable workflows on the table so every dollar can be checked with a calculator before it is committed.
 
 ---
 

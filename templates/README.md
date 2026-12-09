@@ -9,7 +9,7 @@ All templates in this directory use UTF-8 CSV or standard `.xlsx` format so they
 ## 1. [`single-sku-annual-ops-workbook/`](single-sku-annual-ops-workbook/)
 - **File**: `annual-ops-handbook-folding-camping-table.xlsx` + bilingual walkthrough `README.md`
 - **What it covers**: An 8-sheet single-SKU annual operating workbook covering Monthly Action, Experiment Log, 12-Month P&L & Traffic, 30/90/180/365-Day Cohort Repeat Tracking, Competitor Listing Evidence, 5-Factor Keyword Scoring, Weekly Competitor Tracking, and Launch/Restock Planning (70/20/10 ad budget split).
-- **Best for**: Founders and small teams who want one complete connected example showing how keyword selection, listing changes, ad spend, and repeat cohorts tie back to monthly net cash.
+- **Best for**: Reviewing one complete connected example showing how keyword selection, listing changes, ad spend, and repeat cohorts tie back to monthly net cash.
 
 ## 2. [`unit-economics-and-ad-loan-ledger.csv`](unit-economics-and-ad-loan-ledger.csv)
 - **What it covers**:

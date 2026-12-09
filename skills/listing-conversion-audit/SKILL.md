@@ -1,11 +1,10 @@
 ---
 name: listing-conversion-audit
 description: >
-  Six-layer ecommerce product listing conversion audit skill for small business
-  owners and lean operators. Use when diagnosing why a product page gets clicks
-  but under-converts, reviewing a launch listing before turning on paid ads, or
-  benchmarking an existing product page against buyer questions and AI shopping
-  assistant readability.
+  Six-layer ecommerce product listing conversion audit skill. Use when diagnosing
+  why a product page gets clicks but under-converts, reviewing a launch listing
+  before turning on paid ads, or benchmarking an existing product page against
+  buyer questions and AI shopping assistant readability.
 ---
 
 # Listing Conversion Audit / 商品详情页 6 层转化体检规范

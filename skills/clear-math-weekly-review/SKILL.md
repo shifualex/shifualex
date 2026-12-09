@@ -1,11 +1,10 @@
 ---
 name: clear-math-weekly-review
 description: >
-  Weekly clear-math financial, advertising, and stop-loss review skill for small
-  business owners, founders, and one-person ecommerce operators. Operationalizes
-  "machines enforce rules; humans decide direction" by auditing trailing 7-day
-  and 30-day exports, flagging data illusions, triaging search terms, and
-  producing a read-only action proposal requiring human sign-off.
+  Weekly clear-math financial, advertising, and stop-loss review skill.
+  Operationalizes "machines enforce rules; humans decide direction" by auditing
+  trailing 7-day and 30-day exports, flagging data illusions, triaging search
+  terms, and producing a read-only action proposal requiring human sign-off.
 ---
 
 # Clear-Math Weekly Review / 每周明白账与止损复盘规范

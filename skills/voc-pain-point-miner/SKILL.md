@@ -1,11 +1,10 @@
 ---
 name: voc-pain-point-miner
 description: >
-  Three-source Voice of Customer (VOC) clustering and pain-point synthesis skill for
-  ecommerce founders and product operators. Use when analyzing customer reviews,
-  return-reason logs, and unfiltered buyer community discussions to extract ranked
-  pain points, winning product benefits, unmet demand gaps, and buyer questions for
-  listing optimization or product iteration.
+  Three-source Voice of Customer (VOC) clustering and pain-point synthesis skill.
+  Use when analyzing customer reviews, return-reason logs, and unfiltered buyer
+  community discussions to extract ranked pain points, winning product benefits,
+  unmet demand gaps, and buyer questions for listing optimization or product iteration.
 ---
 
 # VOC Pain-Point Miner / 三源买家声音（VOC）聚类与痛点提炼规范
