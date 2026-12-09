@@ -8,7 +8,7 @@ Open-source formulas, spreadsheets, zero-dependency Python scripts, and AI Agent
 
 Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slow inventory turnover, and one-time cold traffic quietly drain net cash. This repository puts the operating formulas, weekly checklists, and repeatable workflows on the table so every dollar can be checked with a calculator before it is committed.
 
-> **Start Here**: Follow the **[Step-by-Step Workflow Guide](guides/step-by-step-guide.md)** — a 4-step runnable sequence (`Input -> Command/Tool -> Output -> Next file`) covering `clear_math_calc.py`, VOC & listing AI Skills, `ad_search_term_triage.py`, and weekly review + cohort templates.
+> **Start Here**: Follow the **[Step-by-Step Workflow Guide](guides/step-by-step-guide.md)** — a 4-step runnable sequence (`Input -> Command/Tool -> Output -> Next file`) covering VOC & listing AI Skills, unit-economics & breakeven math, CPC & search-term triage, and weekly review + 12-month repeat cohorts.
 
 ---
 

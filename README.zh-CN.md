@@ -8,7 +8,7 @@
 
 后台有单并不自动等于赚到活钱——隐性费用、无账推广、慢周转库存与一次性冷流量，常常在不经意间吃掉净现金。这个仓库把算账公式、每周体检动作和可复用的 AI 巡检规则直接摊在桌面上，方便投钱之前先用计算器验证每一笔账。
 
-> **推荐阅读入口（Start Here）**：直接按 **[《工具箱分步实操指引》](guides/step-by-step-guide.zh-CN.md)** 上手 —— 按「输入 → 命令/工具 → 输出 → 下一步文件」整理的 4 步可执行流程，串起 `clear_math_calc.py`、VOC 与页面体检 Skills、`ad_search_term_triage.py` 及周度复盘/复购模板（另有 [English Version](guides/step-by-step-guide.md)）。
+> **推荐阅读入口（Start Here）**：直接按 **[《工具箱分步实操指引》](guides/step-by-step-guide.zh-CN.md)** 上手 —— 按「输入 → 命令/工具 → 输出 → 下一步文件」整理的 4 步可执行流程，依次串起 VOC 与页面体检 Skills、单品盈亏账与保本线、允许 CPC 与搜索词分流、周度复盘与 12 个月复购追踪（另有 [English Version](guides/step-by-step-guide.md)）。
 
 ---
 
