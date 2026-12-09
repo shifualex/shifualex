@@ -1,0 +1,9 @@
+row_type,cohort_label,observation_window,currency,cohort_buyers,cac_per_buyer,first_order_contribution_per_buyer,repeat_buyers_within_window,repeat_rate_pct,repeat_contribution_per_repeat_buyer,first_order_net_cashflow,repeat_order_contribution_total,cumulative_cohort_net_contribution,net_contribution_per_acquired_buyer,payback_status,notes
+Illustrative Model,Scenario-A-Low-CAC-No-Repeat,12 months,USD,100,12.00,14.00,0,0.00%,20.00,200.00,0.00,200.00,2.00,First-Order Profitable,Early or niche traffic where first order alone stays positive
+Illustrative Model,Scenario-B-High-CAC-10pct-Repeat,12 months,USD,100,18.00,14.00,10,10.00%,20.00,-400.00,200.00,-200.00,-2.00,Net Loss,Mature-platform CPC reality without enough repeat lift
+Illustrative Model,Scenario-C-High-CAC-20pct-Repeat,12 months,USD,100,18.00,14.00,20,20.00%,20.00,-400.00,400.00,0.00,0.00,Breakeven,20% repeat rate fully recovers -$400 first-order acquisition deficit
+Illustrative Model,Scenario-D-High-CAC-30pct-Repeat,12 months,USD,100,18.00,14.00,30,30.00%,20.00,-400.00,600.00,200.00,2.00,Net Profitable,30% repeat rate turns a -$4 first-order deficit into +$2 net profit per buyer
+Template Blank,YOUR-COHORT-2026-01,90 days,USD,,,,,,,,,,,,Only score cohorts that have completed the full window
+Template Blank,YOUR-COHORT-2026-01,365 days,USD,,,,,,,,,,,,Count unique buyers who placed a separate-day repeat or accessory order
+Template Blank,YOUR-COHORT-2026-02,90 days,USD,,,,,,,,,,,,Keep currency and contribution margin definitions identical across orders
+Template Blank,YOUR-COHORT-2026-03,90 days,USD,,,,,,,,,,,,Track Promo or Warranty source if testing a new repeat wedge

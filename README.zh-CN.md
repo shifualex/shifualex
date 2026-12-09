@@ -1,0 +1,119 @@
+# 跨境老师傅（Shifu Alex）— 明白账与精益经营开源工具箱
+
+**算清时间账、流量账和利润账，把生意做成可持续的正现金流。**
+
+[English](README.md) | [简体中文](README.zh-CN.md)
+
+这是一套面向**中小老板、创业者、准备入局的创业新手与一人公司**的开源经营工具箱，包含可复算公式手册、拿来即用的分析表格、纯本地零依赖 Python 脚本与通用 AI Agent Skills。
+
+很多中小电商团队并不是不够努力，而是后台看起来天天有单，实际却被隐性费用、无账推广、慢周转库存和一次性冷流量悄悄吃干了净现金。这个仓库把算账公式、每周体检动作和可复用的 AI 巡检规则直接摊在桌面上，方便你投钱之前先用计算器验证每一笔账。
+
+---
+
+## 核心模块总览
+
+| 模块 | 目录 | 解决什么真实卡点 | 3 秒上手 |
+| :--- | :--- | :--- | :--- |
+| **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 用可复算的公式、8 暗坑体检表、周期飞轮图与术语表，替代凭感觉拍脑袋。 | 打开 [`01-clear-math-formulas.md`](playbooks/01-clear-math-formulas.md) |
+| **2. 经营分析表格模板** | [`templates/`](templates/) | 直接套用单品年度运营 8 表样板、含税盈亏与广告“借—还”台账、12 个月复购追踪表。 | 打开 [`templates/README.md`](templates/README.md) |
+| **3. 轻量本地脚本** | [`scripts/`](scripts/) | 零第三方依赖、不连任何店铺 API，一键算 5 条明白账公式并自动分流搜索词 CSV。 | `python3 scripts/clear_math_calc.py --help` |
+| **4. 通用 AI Agent Skills** | [`skills/`](skills/) | 让 AI 承担重复的评论聚类、详情页体检与周度对账，把人的精力留给方向与拍板。 | 将任意 `SKILL.md` 载入你的 AI Agent 工具 |
+
+---
+
+## 仓库目录结构
+
+```text
+shifualex/
+├── README.md                                  # 英文主门面
+├── README.zh-CN.md                            # 简体中文门面（当前文档）
+├── LICENSE                                    # 代码与模板 MIT；方法论与 Skills 采用 CC BY-NC-SA 4.0
+├── playbooks/
+│   ├── 01-clear-math-formulas.md              # 5 条广告明白账公式 + 7 条盈亏底线公式（中英对照）
+│   ├── 02-hidden-profit-leaks-checklist.md    # 8 个隐藏利润暗坑 + 现金流/供应链/合规自查清单
+│   ├── 03-four-cycles-and-flywheel-map.md     # 电商四层周期论 + 排名/内容飞轮速查图谱
+│   └── 04-ecommerce-growth-glossary.md        # 跨境增长与流量核心术语中英速查表
+├── templates/
+│   ├── README.md                              # 3 套表格的使用说明与口径提示
+│   ├── unit-economics-and-ad-loan-ledger.csv  # 单品含税盈亏底线 + 流量“借—还”台账模板
+│   ├── cohort-repeat-purchase-tracker.csv     # 12 个月同批复购率与累计现金流回正追踪表
+│   └── single-sku-annual-ops-workbook/        # 单品年度运营 8 表脱敏样板包（含教学模拟示例）
+├── scripts/
+│   ├── clear_math_calc.py                     # 5 条明白账公式 CLI 与函数库
+│   ├── ad_search_term_triage.py               # 搜索词本地分流脚本（7 天归因 + 2 倍判死点击线）
+│   ├── sample_data/sample_search_terms.csv    # 纯虚构脱敏测算示例 CSV
+│   └── tests/test_scripts.py                  # 自动化单元测试（Python 标准库 unittest）
+└── skills/
+    ├── voc-pain-point-miner/SKILL.md          # 三源买家声音（VOC）聚类与痛点提炼规范
+    ├── listing-conversion-audit/SKILL.md      # 商品详情页 6 层转化体检规范
+    └── clear-math-weekly-review/SKILL.md      # 小老板与一人公司每周明白账与止损复盘规范
+```
+
+---
+
+## 快速上手
+
+### 1. 运行明白账计算器（Python 3.9+，零第三方依赖）
+
+```bash
+# 计算允许最高 CPC（测算示例：售价 $49.99、目标 ACoS 25%、转化率 12%）
+python3 scripts/clear_math_calc.py cpc --price 49.99 --target-acos 0.25 --cvr 0.12
+
+# 计算 0 单关键词否词前的判死点击线
+python3 scripts/clear_math_calc.py kill-clicks --price 49.99 --target-acos 0.25 --cpc 1.25
+
+# 计算小预算每天最多集中测试几个词
+python3 scripts/clear_math_calc.py daily-keywords --daily-budget 30 --avg-cpc 1.20
+
+# 计算广告后真实净利率 与 一人公司月保本销量
+python3 scripts/clear_math_calc.py net-margin --pre-ad-margin 0.32 --tacos 0.18
+python3 scripts/clear_math_calc.py breakeven --annual-fixed-cost 18000 --unit-gross-profit 12.50
+```
+
+### 2. 本地分流搜索词报表 CSV
+
+强制执行两条纪律：先满 **7 天归因窗口**，再按 **2 倍单件目标广告费对应的点击数且 0 单** 决定是否止损，避免刚点几次就误杀潜力词，也避免只烧不出单的词一直流血。
+
+```bash
+python3 scripts/ad_search_term_triage.py \
+  --input scripts/sample_data/sample_search_terms.csv \
+  --price 49.99 \
+  --target-acos 0.25
+```
+
+### 3. 运行单元测试验证
+
+```bash
+python3 -m unittest discover -s scripts/tests -v
+```
+
+### 4. 使用通用 AI Agent Skills
+
+[`skills/`](skills/) 下的 3 个目录均为独立、干净的 `SKILL.md` 规范，可直接放进 Claude Code、Codex、Cursor 或你自己的 Agent 工作流中使用。只需喂入你导出的评论、退货或广告 CSV 即可按统一标准输出结论。
+
+- **分工原则**：**机器守规矩，人定方向。** AI 负责每日巡检、算账、聚类与标红异常；所有动钱的调价、加预算与下架动作，必须由人审核后拍板。
+
+---
+
+## 配套原则
+
+1. **广告不是为了赚广告的钱，是为了买自然排名**：在成熟平台的广告费夹缝里，把一次性客户转化为复购客户，才是长期稳定盈利的出口。
+2. **时间是优先成本**：不冒进（省资金成本），不拖沓（抓成功窗口），用清晰的数据标准替代情绪化操作。
+3. **所有示例均可计算器复算**：仓库内所有演示数据均显式标注「测算示例 / *Illustrative Model*」，方便你替换成自己的真实结算单数据逐行核验。
+
+---
+
+## 延伸阅读与配套资源
+
+- **在线明白账计算器与表格免翻墙直链下载**：[https://shifualex.com](https://shifualex.com)（不熟悉 Git 的朋友可直接在官网下载同款表格模板）
+- **配套中文双书（一攻一守）**：
+  - **《复购为王》**：写给老板与决策者——定周期、筑底座、推势能、赢复购，清清楚楚地去博。
+  - **《盈利为本》**：写给一线运营与经营伙伴——算实账、守红线、控周转、稳落袋，兢兢业业地去干。
+- **英文配套书（Amazon KDP）**：*No Repeat, No Profit.*
+
+## 开源协议
+
+- `scripts/` 与 `templates/`：**MIT License**（可自由用于自身业务与二次开发）
+- `playbooks/` 与 `skills/`：**CC BY-NC-SA 4.0**（允许学习、署名分享与自用，禁止未经授权的商业搬运与打包售卖）
+
+完整条款见 [`LICENSE`](LICENSE)。

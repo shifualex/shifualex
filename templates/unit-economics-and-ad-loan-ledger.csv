@@ -1,0 +1,13 @@
+section,row_type,sku_or_month,currency,realized_price_or_marketing_spend,referral_fee,fba_fulfillment_fee,tax_inclusive_cogs,freight_and_duty,base_profit_floor_usd,base_profit_floor_pct,net_return_loss,storage_and_aged_fee,promo_coupon_discount,fx_loss,full_scope_profit_floor_usd,full_scope_profit_floor_pct,expected_mature_monthly_profit,allowed_payback_months,launch_ad_credit_limit,monthly_operating_cashflow,cumulative_ad_loan_balance,status_and_action
+UNIT_ECONOMICS,Illustrative Model,DEMO-SKU-01,USD,50.00,7.50,6.50,11.00,3.50,21.50,43.00%,1.75,0.75,1.50,0.50,17.00,34.00%,2500.00,4,10000.00,,,Verify Base Floor day 1 and back-fill Full-Scope Floor after full settlement cycle
+UNIT_ECONOMICS,Template Blank,YOUR-SKU-01,USD,,,,,,,,,,,,,,,,,,,Enter single-currency actuals from settlement report and freight invoices
+UNIT_ECONOMICS,Template Blank,YOUR-SKU-02,USD,,,,,,,,,,,,,,,,,,,Enter single-currency actuals from settlement report and freight invoices
+AD_LOAN_LEDGER,Illustrative Model,M1 (Launch),USD,4200.00,,,,,,,,,,,,,,,10000.00,-2600.00,-2600.00,Borrowing within 10000 credit limit; track CVR and organic rank climb
+AD_LOAN_LEDGER,Illustrative Model,M2 (Checkpoint),USD,3800.00,,,,,,,,,,,,,,,10000.00,-1400.00,-4000.00,Checkpoint: verify core keyword rank top-15 and CVR vs category baseline
+AD_LOAN_LEDGER,Illustrative Model,M3 (Ramp),USD,3100.00,,,,,,,,,,,,,,,10000.00,1200.00,-2800.00,Milestones met; positive monthly cashflow repays launch loan first
+AD_LOAN_LEDGER,Illustrative Model,M4 (Maturity),USD,2600.00,,,,,,,,,,,,,,,10000.00,2200.00,-600.00,Continue repayment; no profit dividend until balance reaches 0
+AD_LOAN_LEDGER,Illustrative Model,M5 (Paid Off),USD,2500.00,,,,,,,,,,,,,,,10000.00,2600.00,2000.00,Launch loan repaid in full; route net surplus into Profit Reserve Account
+AD_LOAN_LEDGER,Template Blank,M1 (Your SKU),USD,,,,,,,,,,,,,,,,,,,Do not exceed Launch Ad Credit Limit
+AD_LOAN_LEDGER,Template Blank,M2 (Checkpoint),USD,,,,,,,,,,,,,,,,,,,If milestones fail at deadline write off honestly and stop bleeding
+AD_LOAN_LEDGER,Template Blank,M3 (Ramp),USD,,,,,,,,,,,,,,,,,,,Apply positive cashflow strictly to repay M1-M2 balance first
+AD_LOAN_LEDGER,Template Blank,M4 (Maturity),USD,,,,,,,,,,,,,,,,,,,Transfer to profit reserve only after cumulative balance turns positive
