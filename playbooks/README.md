@@ -1,6 +1,6 @@
 # Playbooks Index / 实战速查手册索引
 
-Concise, verifiable reference docs for ecommerce unit economics, profit leaks, cycle positioning, terminology, and 2025 US promo fees.
+Concise, verifiable reference docs for ecommerce unit economics, profit leaks, cycle positioning, terminology, 2025 US promo fees, dual-speed bid control, and supply-chain inventory checks.
 
 ---
 
@@ -13,6 +13,8 @@ Concise, verifiable reference docs for ecommerce unit economics, profit leaks, c
 | Check market, platform, seller, and SKU lifecycle fit before committing launch budget / 判断市场、平台与单品周期定位，避免错配打法 | [`03-four-cycles-and-flywheel-map.md`](03-four-cycles-and-flywheel-map.md) | [`../guides/step-by-step-guide.md`](../guides/step-by-step-guide.md) |
 | Align metric definitions across team & reports (`ACoS`, `TACoS`, `SQP`, `GEO`, `VOC`, `BRB`, `CCC`) / 统一团队与报表的核心指标定义口径 | [`04-ecommerce-growth-glossary.md`](04-ecommerce-growth-glossary.md) | [`../scripts/ad_search_term_triage.py`](../scripts/ad_search_term_triage.py) |
 | Look up 2025 US Amazon Coupon, Deal, PED, Vine, Creator Connections, BRB, and Associates fee rules / 速查 2025 美国站 Coupon、Deal、PED、Vine、达人对接与联盟费率 | [`05-2025-us-promo-fees-quick-ref.md`](05-2025-us-promo-fees-quick-ref.md) | [`../templates/worst-case-unit-economics-illustrative.csv`](../templates/worst-case-unit-economics-illustrative.csv) |
+| Design a slow-loop vs. fast-loop bounded bid controller with safety guardrails / 搭一套慢环定约束 + 快环有界步进调价的双速出价控制架构 | [`06-dual-speed-bid-control.md`](06-dual-speed-bid-control.md) | [`../skills/amazon-ads-report-analysis/SKILL.md`](../skills/amazon-ads-report-analysis/SKILL.md) |
+| Plan a 200–500 unit test run, full lead time, safety stock, ROP, and supplier QA / 核对 200–500 件小批试单、完整交期、安全库存补货点与出货品控 | [`07-supply-chain-and-inventory-checklist.md`](07-supply-chain-and-inventory-checklist.md) | [`../templates/unit-economics-and-ad-loan-ledger.csv`](../templates/unit-economics-and-ad-loan-ledger.csv) |
 
 ---
 

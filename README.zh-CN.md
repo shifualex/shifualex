@@ -25,12 +25,17 @@
 | 用 7 天归因 + 2 倍点击止损规则本地分流搜索词 CSV | `python3 scripts/ad_search_term_triage.py --input scripts/sample_data/sample_search_terms.csv --price 49.99 --target-acos 0.25` |
 | 核算含税盈亏底线并给新品推广设“借—还”预算上限 | [`templates/unit-economics-and-ad-loan-ledger.csv`](templates/unit-economics-and-ad-loan-ledger.csv) |
 | 排查 8 大隐藏利润暗坑与现金转换周期（CCC） | [`playbooks/02-hidden-profit-leaks-checklist.md`](playbooks/02-hidden-profit-leaks-checklist.md) |
+| 搭一套“慢环定约束 + 快环有界步进调价”的双速广告出价控制架构 | [`playbooks/06-dual-speed-bid-control.md`](playbooks/06-dual-speed-bid-control.md) |
+| 核对 200–500 件小批试单、完整交期、安全库存与补货点（ROP）及出货品控 | [`playbooks/07-supply-chain-and-inventory-checklist.md`](playbooks/07-supply-chain-and-inventory-checklist.md) |
 | 追踪 12 个月同批复购率与累计现金回正点 | [`templates/cohort-repeat-purchase-tracker.csv`](templates/cohort-repeat-purchase-tracker.csv) |
 | 从评论、退货日志与社媒讨论里聚类买家痛点与复购钩子（AI Skill） | [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) |
 | 投广告前按 6 层结构给商品详情页做转化体检（AI Skill） | [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) |
 | 用八维拆解产出 11 项 Amazon Listing 策划与合规核查（AI Skill） | [`skills/amazon-listing-planner/SKILL.md`](skills/amazon-listing-planner/SKILL.md) |
+| 分析本地 SP/SB/SD 广告 CSV/Excel 报告，输出 ACoS/ROAS 诊断与竞价/预算建议（AI Skill） | [`skills/amazon-ads-report-analysis/SKILL.md`](skills/amazon-ads-report-analysis/SKILL.md) |
 | 按周做只读明白账与止损复盘（AI Skill） | [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) |
 | 基于本地 CSV/Excel 先做时间口径校验再生成周报与月报（AI Skill） | [`skills/ecommerce-weekly-monthly-report/SKILL.md`](skills/ecommerce-weekly-monthly-report/SKILL.md) |
+| 审计跨境产品认证（EU/US/UK/CN）、海关申报单证与平台政策红线（AI Skill） | [`skills/compliance-check/SKILL.md`](skills/compliance-check/SKILL.md) |
+| 把机械提取/分类/格式化任务路由给本地或低成本小模型，保留强模型决策与验收（AI Skill） | [`skills/weak-model-router/SKILL.md`](skills/weak-model-router/SKILL.md) |
 | 按输出类型路由双模视觉规范与 HCI 清单排版报告/看板/PPT（AI Skill） | [`skills/report-design-director/SKILL.md`](skills/report-design-director/SKILL.md) |
 
 ---
@@ -40,10 +45,10 @@
 | 模块 | 目录 | 解决什么真实卡点 | 3 秒上手 |
 | :--- | :--- | :--- | :--- |
 | **0. 2027 实战分步指引** | [`guides/`](guides/) | 4 步实战流程 + 2027 零返佣开源工具清单（选品调研 → 盈利与供应链风控 → 冷启动投放 → 日常 AI 巡检与复购）。 | 打开 [`step-by-step-guide.zh-CN.md`](guides/step-by-step-guide.zh-CN.md) |
-| **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 可复算公式、8 暗坑体检表、周期飞轮图、术语表与 2025 美国站促销费率速查。 | 打开 [`playbooks/README.md`](playbooks/README.md) |
+| **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 7 份速查手册：可复算公式、8 暗坑与供应链品控清单、周期飞轮图、术语表、2025 美国站促销费率与双速出价架构卡。 | 打开 [`playbooks/README.md`](playbooks/README.md) |
 | **2. 经营分析表格模板** | [`templates/`](templates/) | 直接套用单品年度运营 8 表样板、三档价位压力测算表、含税盈亏与广告“借—还”台账、12 个月复购追踪表。 | 打开 [`templates/README.md`](templates/README.md) |
 | **3. 轻量本地脚本** | [`scripts/`](scripts/) | 零第三方依赖、不连任何店铺 API，一键算 5 条明白账公式并自动分流搜索词 CSV。 | `python3 scripts/clear_math_calc.py --help` |
-| **4. 通用 AI Agent Skills** | [`skills/`](skills/) | 6 套独立规范，覆盖 VOC 聚类、详情页体检、Listing 策划、周度止损对账、周报月报生成与报告视觉排版。 | 将任意 `SKILL.md` 载入你的 AI Agent 工具 |
+| **4. 通用 AI Agent Skills** | [`skills/`](skills/) | 9 套独立规范，覆盖 VOC 聚类、详情页体检、Listing 策划、SP/SB/SD 广告分析、周度止损对账、周月报生成、跨境合规审计、弱模型路由与报告视觉排版。 | 将任意 `SKILL.md` 载入你的 AI Agent 工具 |
 
 ---
 
@@ -63,7 +68,9 @@ shifualex/
 │   ├── 02-hidden-profit-leaks-checklist.md    # 8 个隐藏利润暗坑 + 现金流/供应链/合规自查清单
 │   ├── 03-four-cycles-and-flywheel-map.md     # 电商四层周期论 + 排名/内容飞轮速查图谱
 │   ├── 04-ecommerce-growth-glossary.md        # 跨境增长与流量核心术语中英速查表
-│   └── 05-2025-us-promo-fees-quick-ref.md     # 2025 美国站 Coupon、Deal、PED、Vine 与达人费率速查
+│   ├── 05-2025-us-promo-fees-quick-ref.md     # 2025 美国站 Coupon、Deal、PED、Vine 与达人费率速查
+│   ├── 06-dual-speed-bid-control.md           # 双速广告出价控制架构速查卡（慢环约束 + 快环有界步进）
+│   └── 07-supply-chain-and-inventory-checklist.md # 小批试单、交期拆解、补货点（ROP）与品控速查清单
 ├── templates/
 │   ├── README.md                              # 4 套表格的使用说明与口径提示
 │   ├── unit-economics-and-ad-loan-ledger.csv  # 单品含税盈亏底线 + 流量“借—还”台账模板
@@ -79,8 +86,11 @@ shifualex/
     ├── voc-pain-point-miner/SKILL.md             # 三源买家声音（VOC）聚类与痛点提炼规范
     ├── listing-conversion-audit/SKILL.md         # 商品详情页 6 层转化体检规范
     ├── amazon-listing-planner/SKILL.md           # 亚马逊八维拆解与 11 项 Listing 策划规范
+    ├── amazon-ads-report-analysis/SKILL.md       # 亚马逊 SP/SB/SD 广告 CSV/Excel 报告分析规范
     ├── clear-math-weekly-review/SKILL.md         # 每周明白账与止损复盘规范
     ├── ecommerce-weekly-monthly-report/SKILL.md  # 跨平台电商周报与月报生成规范
+    ├── compliance-check/SKILL.md                 # 跨境产品认证、海关申报与平台政策合规审计规范
+    ├── weak-model-router/SKILL.md                # 弱模型分层路由与受控暂存 Worker 模式规范
     └── report-design-director/SKILL.md           # 报告与视觉输出双模设计及 HCI 规范
 ```
 
@@ -124,13 +134,16 @@ python3 -m unittest discover -s scripts/tests -v
 
 ### 4. 使用通用 AI Agent Skills
 
-[`skills/`](skills/) 下的 6 个目录均为独立、干净的 `SKILL.md` 规范，可直接放进 Claude Code、Codex、Cursor 或你自己的 Agent 工作流中使用。只需喂入你导出的评论、退货、销量或广告 CSV，或粘贴产品资料，即可按统一标准输出结论：
+[`skills/`](skills/) 下的 9 个目录均为独立、干净的 `SKILL.md` 规范，可直接放进 Claude Code、Codex、Cursor 或你自己的 Agent 工作流中使用。只需喂入你导出的评论、退货、销量或广告 CSV，或粘贴产品资料，即可按统一标准输出结论：
 
 - [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) — 三源买家声音（VOC）聚类与痛点提炼
 - [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) — 商品详情页 6 层转化体检
 - [`skills/amazon-listing-planner/SKILL.md`](skills/amazon-listing-planner/SKILL.md) — 八维素材拆解、11 项 Listing 策划与合规核查
+- [`skills/amazon-ads-report-analysis/SKILL.md`](skills/amazon-ads-report-analysis/SKILL.md) — 本地 SP/SB/SD 广告 CSV/Excel 报告分析、关键词分流与竞价/预算建议
 - [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) — 每周明白账与搜索词止损复盘
 - [`skills/ecommerce-weekly-monthly-report/SKILL.md`](skills/ecommerce-weekly-monthly-report/SKILL.md) — 跨平台电商周报与月报生成（含第零原则时间/粒度/币种校验）
+- [`skills/compliance-check/SKILL.md`](skills/compliance-check/SKILL.md) — 跨境产品认证、海关申报单证与平台政策合规审计
+- [`skills/weak-model-router/SKILL.md`](skills/weak-model-router/SKILL.md) — 机械/提取任务路由到本地或低成本小模型，保留强模型决策与验收
 - [`skills/report-design-director/SKILL.md`](skills/report-design-director/SKILL.md) — 输出类型路由、浅深双模视觉规范与 HCI 清单
 
 - **分工原则**：**机器守规矩，人定方向。** AI 负责每日巡检、算账、聚类与标红异常；所有动钱的调价、加预算与下架动作，必须由人审核后拍板。

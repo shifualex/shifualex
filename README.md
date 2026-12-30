@@ -25,12 +25,17 @@ Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slo
 | Triage an Amazon search-term CSV with 7-day attribution + 2x stop-loss rules | `python3 scripts/ad_search_term_triage.py --input scripts/sample_data/sample_search_terms.csv --price 49.99 --target-acos 0.25` |
 | Lock a tax-inclusive profit floor & cap launch ad debt (Borrow-and-Repay ledger) | [`templates/unit-economics-and-ad-loan-ledger.csv`](templates/unit-economics-and-ad-loan-ledger.csv) |
 | Audit 8 hidden profit leaks & cash conversion cycle (`CCC`) | [`playbooks/02-hidden-profit-leaks-checklist.md`](playbooks/02-hidden-profit-leaks-checklist.md) |
+| Design a slow-loop vs. fast-loop bounded bid controller with safety guardrails | [`playbooks/06-dual-speed-bid-control.md`](playbooks/06-dual-speed-bid-control.md) |
+| Plan a 200–500 unit test run, lead time, reorder point (`ROP`), and supplier QA | [`playbooks/07-supply-chain-and-inventory-checklist.md`](playbooks/07-supply-chain-and-inventory-checklist.md) |
 | Model 12-month repeat cohorts & payback break-even | [`templates/cohort-repeat-purchase-tracker.csv`](templates/cohort-repeat-purchase-tracker.csv) |
 | Mine reviews, return logs & community threads for pain points (AI Skill) | [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) |
 | Audit a product page across 6 conversion layers before scaling ads (AI Skill) | [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) |
 | Plan an 11-item Amazon listing with 8-dimension teardown & compliance checks (AI Skill) | [`skills/amazon-listing-planner/SKILL.md`](skills/amazon-listing-planner/SKILL.md) |
+| Analyze SP/SB/SD ad CSV/Excel reports for ACoS, ROAS, bid & budget actions (AI Skill) | [`skills/amazon-ads-report-analysis/SKILL.md`](skills/amazon-ads-report-analysis/SKILL.md) |
 | Run a read-only weekly clear-math & stop-loss review (AI Skill) | [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) |
 | Build verified weekly & monthly ecommerce reports from local CSV/Excel exports (AI Skill) | [`skills/ecommerce-weekly-monthly-report/SKILL.md`](skills/ecommerce-weekly-monthly-report/SKILL.md) |
+| Audit cross-border product certifications, customs docs & platform policies (AI Skill) | [`skills/compliance-check/SKILL.md`](skills/compliance-check/SKILL.md) |
+| Route mechanical/extraction tasks to fast local/small models with guardrails (AI Skill) | [`skills/weak-model-router/SKILL.md`](skills/weak-model-router/SKILL.md) |
 | Route & format reports, dashboards, slides, and visual briefs with HCI checks (AI Skill) | [`skills/report-design-director/SKILL.md`](skills/report-design-director/SKILL.md) |
 
 ---
@@ -40,10 +45,10 @@ Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slo
 | Module | Path | What Problem It Solves | Quick Start |
 | :--- | :--- | :--- | :--- |
 | **0. 2027 Operations Guide** | [`guides/`](guides/) | 4-step workflow + 2027 zero-affiliate-link tool stack (`Product Research -> Unit Economics & Sourcing -> Launch & PPC -> Ongoing Ops & Repeat`). | Open [`step-by-step-guide.md`](guides/step-by-step-guide.md) |
-| **1. Playbooks** | [`playbooks/`](playbooks/) | Verifiable formulas, leak checklists, cycle maps, glossary, and 2025 US promo fee quick-reference. | Open [`playbooks/README.md`](playbooks/README.md) |
+| **1. Playbooks** | [`playbooks/`](playbooks/) | 7 quick-reference guides: verifiable formulas, profit-leak & supply-chain checklists, cycle maps, glossary, 2025 US promo fees, and dual-speed bid control. | Open [`playbooks/README.md`](playbooks/README.md) |
 | **2. Templates** | [`templates/`](templates/) | Turns single-SKU unit economics, price-tier stress tests, ad payback ledgers, and repeat cohorts into ready-to-use tables. | Open [`templates/README.md`](templates/README.md) |
 | **3. Python Scripts** | [`scripts/`](scripts/) | Runs clear-math checks and search-term stop-loss triage locally with zero API keys or dependencies. | `python3 scripts/clear_math_calc.py --help` |
-| **4. AI Agent Skills** | [`skills/`](skills/) | 6 standalone skills covering VOC mining, listing audits, listing planning, weekly stop-loss checks, weekly/monthly reporting, and report visual design. | Load any `SKILL.md` into your coding or ops agent |
+| **4. AI Agent Skills** | [`skills/`](skills/) | 9 standalone skills covering VOC mining, listing audits & planning, SP/SB/SD ad analysis, weekly stop-loss & reporting, compliance audits, weak-model routing, and report visual design. | Load any `SKILL.md` into your coding or ops agent |
 
 ---
 
@@ -63,7 +68,9 @@ shifualex/
 │   ├── 02-hidden-profit-leaks-checklist.md    # 8 Hidden Profit Leaks + Cash/Supply/Compliance Self-Check
 │   ├── 03-four-cycles-and-flywheel-map.md     # Four-Cycle Map + Ranking & Content Momentum Flywheels
 │   ├── 04-ecommerce-growth-glossary.md        # Bilingual Growth & Traffic Metric Glossary
-│   └── 05-2025-us-promo-fees-quick-ref.md     # 2025 US Coupon, Deal, PED, Vine & Creator Fee Quick-Ref
+│   ├── 05-2025-us-promo-fees-quick-ref.md     # 2025 US Coupon, Deal, PED, Vine & Creator Fee Quick-Ref
+│   ├── 06-dual-speed-bid-control.md           # Slow-Loop vs. Fast-Loop Bounded Bid Control Card
+│   └── 07-supply-chain-and-inventory-checklist.md # Small-Batch PO, Lead-Time, ROP & Supplier QA Checklist
 ├── templates/
 │   ├── README.md                              # How to use all 4 templates
 │   ├── unit-economics-and-ad-loan-ledger.csv  # Tax-inclusive floor + Borrow-and-Repay ad ledger
@@ -79,8 +86,11 @@ shifualex/
     ├── voc-pain-point-miner/SKILL.md             # 3-source Voice of Customer clustering spec
     ├── listing-conversion-audit/SKILL.md         # 6-layer product page conversion audit spec
     ├── amazon-listing-planner/SKILL.md           # 8-dimension teardown & 11-item Amazon listing planner
+    ├── amazon-ads-report-analysis/SKILL.md       # Standalone SP/SB/SD CSV/Excel ad analysis & bid spec
     ├── clear-math-weekly-review/SKILL.md         # Weekly clear-math & stop-loss review spec
     ├── ecommerce-weekly-monthly-report/SKILL.md  # Verified weekly & monthly CSV/Excel reporting spec
+    ├── compliance-check/SKILL.md                 # Cross-border product cert, customs & platform audit
+    ├── weak-model-router/SKILL.md                # Multi-model routing & controller-owned worker pattern
     └── report-design-director/SKILL.md           # Output-type routing, dual-mode design & HCI checklist
 ```
 
@@ -124,13 +134,16 @@ python3 -m unittest discover -s scripts/tests -v
 
 ### 4. Use the AI Agent Skills
 
-Each of the 6 folders under [`skills/`](skills/) contains a standalone `SKILL.md` with clear inputs, scoring rules, redlines, and output formats. Copy a skill folder into your preferred AI agent workspace (Claude Code, Codex, Cursor, or custom agent runner) and provide your own exported CSVs, product briefs, or product page text:
+Each of the 9 folders under [`skills/`](skills/) contains a standalone `SKILL.md` with clear inputs, scoring rules, redlines, and output formats. Copy a skill folder into your preferred AI agent workspace (Claude Code, Codex, Cursor, or custom agent runner) and provide your own exported CSVs, product briefs, or product page text:
 
 - [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) — 3-source VOC clustering & pain-point synthesis
 - [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) — 6-layer product page conversion audit
 - [`skills/amazon-listing-planner/SKILL.md`](skills/amazon-listing-planner/SKILL.md) — 8-dimension teardown, 11-item Amazon listing deliverable & compliance checklist
+- [`skills/amazon-ads-report-analysis/SKILL.md`](skills/amazon-ads-report-analysis/SKILL.md) — Standalone SP/SB/SD CSV/Excel report analysis, term classification & bid/budget rules
 - [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) — Weekly clear-math & search-term stop-loss review
 - [`skills/ecommerce-weekly-monthly-report/SKILL.md`](skills/ecommerce-weekly-monthly-report/SKILL.md) — Date/currency-verified weekly & monthly business reporting
+- [`skills/compliance-check/SKILL.md`](skills/compliance-check/SKILL.md) — Cross-border product certification, customs declaration & platform policy audit
+- [`skills/weak-model-router/SKILL.md`](skills/weak-model-router/SKILL.md) — Local-first weak-model routing & controller-owned staging worker pattern
 - [`skills/report-design-director/SKILL.md`](skills/report-design-director/SKILL.md) — Output-type routing, dual-mode visual spec & HCI checklist
 
 - **Principle**: *Machines enforce rules; humans decide direction.* Never let an automated workflow change live prices, bids, or budgets without explicit human sign-off.
