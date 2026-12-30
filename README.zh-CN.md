@@ -28,7 +28,10 @@
 | 追踪 12 个月同批复购率与累计现金回正点 | [`templates/cohort-repeat-purchase-tracker.csv`](templates/cohort-repeat-purchase-tracker.csv) |
 | 从评论、退货日志与社媒讨论里聚类买家痛点与复购钩子（AI Skill） | [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) |
 | 投广告前按 6 层结构给商品详情页做转化体检（AI Skill） | [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) |
+| 用八维拆解产出 11 项 Amazon Listing 策划与合规核查（AI Skill） | [`skills/amazon-listing-planner/SKILL.md`](skills/amazon-listing-planner/SKILL.md) |
 | 按周做只读明白账与止损复盘（AI Skill） | [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) |
+| 基于本地 CSV/Excel 先做时间口径校验再生成周报与月报（AI Skill） | [`skills/ecommerce-weekly-monthly-report/SKILL.md`](skills/ecommerce-weekly-monthly-report/SKILL.md) |
+| 按输出类型路由双模视觉规范与 HCI 清单排版报告/看板/PPT（AI Skill） | [`skills/report-design-director/SKILL.md`](skills/report-design-director/SKILL.md) |
 
 ---
 
@@ -40,7 +43,7 @@
 | **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 可复算公式、8 暗坑体检表、周期飞轮图、术语表与 2025 美国站促销费率速查。 | 打开 [`playbooks/README.md`](playbooks/README.md) |
 | **2. 经营分析表格模板** | [`templates/`](templates/) | 直接套用单品年度运营 8 表样板、三档价位压力测算表、含税盈亏与广告“借—还”台账、12 个月复购追踪表。 | 打开 [`templates/README.md`](templates/README.md) |
 | **3. 轻量本地脚本** | [`scripts/`](scripts/) | 零第三方依赖、不连任何店铺 API，一键算 5 条明白账公式并自动分流搜索词 CSV。 | `python3 scripts/clear_math_calc.py --help` |
-| **4. 通用 AI Agent Skills** | [`skills/`](skills/) | 让 AI 承担重复的评论聚类、详情页体检与周度对账，把人的精力留给方向与拍板。 | 将任意 `SKILL.md` 载入你的 AI Agent 工具 |
+| **4. 通用 AI Agent Skills** | [`skills/`](skills/) | 6 套独立规范，覆盖 VOC 聚类、详情页体检、Listing 策划、周度止损对账、周报月报生成与报告视觉排版。 | 将任意 `SKILL.md` 载入你的 AI Agent 工具 |
 
 ---
 
@@ -73,9 +76,12 @@ shifualex/
 │   ├── sample_data/sample_search_terms.csv    # 纯虚构脱敏测算示例 CSV
 │   └── tests/test_scripts.py                  # 自动化单元测试（Python 标准库 unittest）
 └── skills/
-    ├── voc-pain-point-miner/SKILL.md          # 三源买家声音（VOC）聚类与痛点提炼规范
-    ├── listing-conversion-audit/SKILL.md      # 商品详情页 6 层转化体检规范
-    └── clear-math-weekly-review/SKILL.md      # 每周明白账与止损复盘规范
+    ├── voc-pain-point-miner/SKILL.md             # 三源买家声音（VOC）聚类与痛点提炼规范
+    ├── listing-conversion-audit/SKILL.md         # 商品详情页 6 层转化体检规范
+    ├── amazon-listing-planner/SKILL.md           # 亚马逊八维拆解与 11 项 Listing 策划规范
+    ├── clear-math-weekly-review/SKILL.md         # 每周明白账与止损复盘规范
+    ├── ecommerce-weekly-monthly-report/SKILL.md  # 跨平台电商周报与月报生成规范
+    └── report-design-director/SKILL.md           # 报告与视觉输出双模设计及 HCI 规范
 ```
 
 ---
@@ -118,7 +124,14 @@ python3 -m unittest discover -s scripts/tests -v
 
 ### 4. 使用通用 AI Agent Skills
 
-[`skills/`](skills/) 下的 3 个目录均为独立、干净的 `SKILL.md` 规范，可直接放进 Claude Code、Codex、Cursor 或你自己的 Agent 工作流中使用。只需喂入你导出的评论、退货或广告 CSV 即可按统一标准输出结论。
+[`skills/`](skills/) 下的 6 个目录均为独立、干净的 `SKILL.md` 规范，可直接放进 Claude Code、Codex、Cursor 或你自己的 Agent 工作流中使用。只需喂入你导出的评论、退货、销量或广告 CSV，或粘贴产品资料，即可按统一标准输出结论：
+
+- [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) — 三源买家声音（VOC）聚类与痛点提炼
+- [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) — 商品详情页 6 层转化体检
+- [`skills/amazon-listing-planner/SKILL.md`](skills/amazon-listing-planner/SKILL.md) — 八维素材拆解、11 项 Listing 策划与合规核查
+- [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) — 每周明白账与搜索词止损复盘
+- [`skills/ecommerce-weekly-monthly-report/SKILL.md`](skills/ecommerce-weekly-monthly-report/SKILL.md) — 跨平台电商周报与月报生成（含第零原则时间/粒度/币种校验）
+- [`skills/report-design-director/SKILL.md`](skills/report-design-director/SKILL.md) — 输出类型路由、浅深双模视觉规范与 HCI 清单
 
 - **分工原则**：**机器守规矩，人定方向。** AI 负责每日巡检、算账、聚类与标红异常；所有动钱的调价、加预算与下架动作，必须由人审核后拍板。
 

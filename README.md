@@ -28,7 +28,10 @@ Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slo
 | Model 12-month repeat cohorts & payback break-even | [`templates/cohort-repeat-purchase-tracker.csv`](templates/cohort-repeat-purchase-tracker.csv) |
 | Mine reviews, return logs & community threads for pain points (AI Skill) | [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) |
 | Audit a product page across 6 conversion layers before scaling ads (AI Skill) | [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) |
+| Plan an 11-item Amazon listing with 8-dimension teardown & compliance checks (AI Skill) | [`skills/amazon-listing-planner/SKILL.md`](skills/amazon-listing-planner/SKILL.md) |
 | Run a read-only weekly clear-math & stop-loss review (AI Skill) | [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) |
+| Build verified weekly & monthly ecommerce reports from local CSV/Excel exports (AI Skill) | [`skills/ecommerce-weekly-monthly-report/SKILL.md`](skills/ecommerce-weekly-monthly-report/SKILL.md) |
+| Route & format reports, dashboards, slides, and visual briefs with HCI checks (AI Skill) | [`skills/report-design-director/SKILL.md`](skills/report-design-director/SKILL.md) |
 
 ---
 
@@ -40,7 +43,7 @@ Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slo
 | **1. Playbooks** | [`playbooks/`](playbooks/) | Verifiable formulas, leak checklists, cycle maps, glossary, and 2025 US promo fee quick-reference. | Open [`playbooks/README.md`](playbooks/README.md) |
 | **2. Templates** | [`templates/`](templates/) | Turns single-SKU unit economics, price-tier stress tests, ad payback ledgers, and repeat cohorts into ready-to-use tables. | Open [`templates/README.md`](templates/README.md) |
 | **3. Python Scripts** | [`scripts/`](scripts/) | Runs clear-math checks and search-term stop-loss triage locally with zero API keys or dependencies. | `python3 scripts/clear_math_calc.py --help` |
-| **4. AI Agent Skills** | [`skills/`](skills/) | Lets AI handle repetitive review mining, listing audits, and weekly rule checks while humans decide direction. | Load any `SKILL.md` into your coding or ops agent |
+| **4. AI Agent Skills** | [`skills/`](skills/) | 6 standalone skills covering VOC mining, listing audits, listing planning, weekly stop-loss checks, weekly/monthly reporting, and report visual design. | Load any `SKILL.md` into your coding or ops agent |
 
 ---
 
@@ -73,9 +76,12 @@ shifualex/
 │   ├── sample_data/sample_search_terms.csv    # 100% fictional illustrative sample CSV
 │   └── tests/test_scripts.py                  # Automated unit tests (Python stdlib unittest)
 └── skills/
-    ├── voc-pain-point-miner/SKILL.md          # 3-source Voice of Customer clustering spec
-    ├── listing-conversion-audit/SKILL.md      # 6-layer product page conversion audit spec
-    └── clear-math-weekly-review/SKILL.md      # Weekly clear-math & stop-loss review spec
+    ├── voc-pain-point-miner/SKILL.md             # 3-source Voice of Customer clustering spec
+    ├── listing-conversion-audit/SKILL.md         # 6-layer product page conversion audit spec
+    ├── amazon-listing-planner/SKILL.md           # 8-dimension teardown & 11-item Amazon listing planner
+    ├── clear-math-weekly-review/SKILL.md         # Weekly clear-math & stop-loss review spec
+    ├── ecommerce-weekly-monthly-report/SKILL.md  # Verified weekly & monthly CSV/Excel reporting spec
+    └── report-design-director/SKILL.md           # Output-type routing, dual-mode design & HCI checklist
 ```
 
 ---
@@ -118,7 +124,14 @@ python3 -m unittest discover -s scripts/tests -v
 
 ### 4. Use the AI Agent Skills
 
-Each folder under [`skills/`](skills/) contains a standalone `SKILL.md` with clear inputs, scoring rules, redlines, and output formats. Copy a skill folder into your preferred AI agent workspace (Claude Code, Codex, Cursor, or custom agent runner) and provide your own exported CSVs or product page text.
+Each of the 6 folders under [`skills/`](skills/) contains a standalone `SKILL.md` with clear inputs, scoring rules, redlines, and output formats. Copy a skill folder into your preferred AI agent workspace (Claude Code, Codex, Cursor, or custom agent runner) and provide your own exported CSVs, product briefs, or product page text:
+
+- [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) — 3-source VOC clustering & pain-point synthesis
+- [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) — 6-layer product page conversion audit
+- [`skills/amazon-listing-planner/SKILL.md`](skills/amazon-listing-planner/SKILL.md) — 8-dimension teardown, 11-item Amazon listing deliverable & compliance checklist
+- [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) — Weekly clear-math & search-term stop-loss review
+- [`skills/ecommerce-weekly-monthly-report/SKILL.md`](skills/ecommerce-weekly-monthly-report/SKILL.md) — Date/currency-verified weekly & monthly business reporting
+- [`skills/report-design-director/SKILL.md`](skills/report-design-director/SKILL.md) — Output-type routing, dual-mode visual spec & HCI checklist
 
 - **Principle**: *Machines enforce rules; humans decide direction.* Never let an automated workflow change live prices, bids, or budgets without explicit human sign-off.
 
