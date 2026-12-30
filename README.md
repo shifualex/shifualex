@@ -14,13 +14,31 @@ Revenue can look busy on a dashboard while hidden fees, unmeasured ad spend, slo
 
 ---
 
+## Tool Index — What Problem Are You Solving?
+
+| What problem are you solving? | Open this file / Run this command |
+| :--- | :--- |
+| Run the full ops workflow end to end (Research -> Margin -> Launch -> Weekly Ops) | [`guides/step-by-step-guide.md`](guides/step-by-step-guide.md) |
+| Compare unit economics across `$18 / $39 / $59.90` price tiers (pre-overhead) | [`templates/worst-case-unit-economics-illustrative.csv`](templates/worst-case-unit-economics-illustrative.csv) |
+| Look up 2025 US Amazon Coupon, Deal, PED, Vine, Creator Connections & Associates fees | [`playbooks/05-2025-us-promo-fees-quick-ref.md`](playbooks/05-2025-us-promo-fees-quick-ref.md) |
+| Compute Max CPC, 0-order kill-click line, daily testable keywords, net margin, or breakeven | `python3 scripts/clear_math_calc.py --help` · [`playbooks/01-clear-math-formulas.md`](playbooks/01-clear-math-formulas.md) |
+| Triage an Amazon search-term CSV with 7-day attribution + 2x stop-loss rules | `python3 scripts/ad_search_term_triage.py --input scripts/sample_data/sample_search_terms.csv --price 49.99 --target-acos 0.25` |
+| Lock a tax-inclusive profit floor & cap launch ad debt (Borrow-and-Repay ledger) | [`templates/unit-economics-and-ad-loan-ledger.csv`](templates/unit-economics-and-ad-loan-ledger.csv) |
+| Audit 8 hidden profit leaks & cash conversion cycle (`CCC`) | [`playbooks/02-hidden-profit-leaks-checklist.md`](playbooks/02-hidden-profit-leaks-checklist.md) |
+| Model 12-month repeat cohorts & payback break-even | [`templates/cohort-repeat-purchase-tracker.csv`](templates/cohort-repeat-purchase-tracker.csv) |
+| Mine reviews, return logs & community threads for pain points (AI Skill) | [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) |
+| Audit a product page across 6 conversion layers before scaling ads (AI Skill) | [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) |
+| Run a read-only weekly clear-math & stop-loss review (AI Skill) | [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) |
+
+---
+
 ## What Is Inside
 
 | Module | Path | What Problem It Solves | Quick Start |
 | :--- | :--- | :--- | :--- |
 | **0. 2027 Operations Guide** | [`guides/`](guides/) | 4-step workflow + 2027 zero-affiliate-link tool stack (`Product Research -> Unit Economics & Sourcing -> Launch & PPC -> Ongoing Ops & Repeat`). | Open [`step-by-step-guide.md`](guides/step-by-step-guide.md) |
-| **1. Playbooks** | [`playbooks/`](playbooks/) | Replaces guesswork with verifiable formulas, leak checklists, cycle maps, and shared vocabulary. | Open [`01-clear-math-formulas.md`](playbooks/01-clear-math-formulas.md) |
-| **2. Templates** | [`templates/`](templates/) | Turns single-SKU unit economics, ad payback ledgers, and repeat cohorts into ready-to-use tables. | Open [`templates/README.md`](templates/README.md) |
+| **1. Playbooks** | [`playbooks/`](playbooks/) | Verifiable formulas, leak checklists, cycle maps, glossary, and 2025 US promo fee quick-reference. | Open [`playbooks/README.md`](playbooks/README.md) |
+| **2. Templates** | [`templates/`](templates/) | Turns single-SKU unit economics, price-tier stress tests, ad payback ledgers, and repeat cohorts into ready-to-use tables. | Open [`templates/README.md`](templates/README.md) |
 | **3. Python Scripts** | [`scripts/`](scripts/) | Runs clear-math checks and search-term stop-loss triage locally with zero API keys or dependencies. | `python3 scripts/clear_math_calc.py --help` |
 | **4. AI Agent Skills** | [`skills/`](skills/) | Lets AI handle repetitive review mining, listing audits, and weekly rule checks while humans decide direction. | Load any `SKILL.md` into your coding or ops agent |
 
@@ -37,14 +55,17 @@ shifualex/
 │   ├── step-by-step-guide.md                  # 2027 Ecommerce Operations Step-by-Step Guide (English)
 │   └── step-by-step-guide.zh-CN.md            # 2027 跨境电商实战分步指引（简体中文）
 ├── playbooks/
+│   ├── README.md                              # Problem-oriented playbooks index (Bilingual)
 │   ├── 01-clear-math-formulas.md              # 5 Ad Clear-Math + 7 Profit-Floor Formulas (Bilingual)
 │   ├── 02-hidden-profit-leaks-checklist.md    # 8 Hidden Profit Leaks + Cash/Supply/Compliance Self-Check
 │   ├── 03-four-cycles-and-flywheel-map.md     # Four-Cycle Map + Ranking & Content Momentum Flywheels
-│   └── 04-ecommerce-growth-glossary.md        # Bilingual Growth & Traffic Metric Glossary
+│   ├── 04-ecommerce-growth-glossary.md        # Bilingual Growth & Traffic Metric Glossary
+│   └── 05-2025-us-promo-fees-quick-ref.md     # 2025 US Coupon, Deal, PED, Vine & Creator Fee Quick-Ref
 ├── templates/
-│   ├── README.md                              # How to use all 3 templates
+│   ├── README.md                              # How to use all 4 templates
 │   ├── unit-economics-and-ad-loan-ledger.csv  # Tax-inclusive floor + Borrow-and-Repay ad ledger
 │   ├── cohort-repeat-purchase-tracker.csv     # 12-month repeat cohort & cumulative cash payback tracker
+│   ├── worst-case-unit-economics-illustrative.csv # $18 / $39 / $59.90 USD pricing-tier stress-test CSV
 │   └── single-sku-annual-ops-workbook/        # 8-sheet annual single-SKU ops workbook (illustrative model)
 ├── scripts/
 │   ├── clear_math_calc.py                     # CLI & library for the 5 Clear-Math formulas

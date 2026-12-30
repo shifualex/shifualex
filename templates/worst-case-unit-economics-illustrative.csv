@@ -1,0 +1,7 @@
+row_type,scenario_name,currency,retail_price_usd,referral_fee_usd,referral_fee_pct,fba_fee_usd,landed_cogs_usd,landed_cogs_pct,return_reserve_usd,return_reserve_pct,pre_ad_contribution_usd,pre_ad_margin_pct,tacos_usd,tacos_pct,net_contribution_pre_overhead_usd,net_margin_pre_overhead_pct,notes
+Illustrative Model / 测算示例,Generic ($18.00),USD,18.00,2.70,15.0%,4.50,4.50,25.0%,0.90,5.0%,5.40,30.0%,3.60,20.0%,1.80,10.0%,Unadjusted for fixed overhead; thin $1.80/unit buffer leaves almost no room for CPC spikes or promos
+Illustrative Model / 测算示例,Standard ($39.00),USD,39.00,5.85,15.0%,6.50,9.75,25.0%,1.95,5.0%,14.95,38.3%,5.85,15.0%,9.10,23.3%,Unadjusted for fixed overhead; mid-tier price absorbs FBA and return reserve while holding $9.10/unit net
+Illustrative Model / 测算示例,Micro-Innovation ($59.90),USD,59.90,8.99,15.0%,7.50,12.00,20.0%,3.00,5.0%,28.41,47.4%,7.19,12.0%,21.22,35.4%,Unadjusted for fixed overhead; still retains 29.4% net margin ($17.63/unit) at 18% launch TACoS
+Template Blank,YOUR-SKU-LOW-PRICE,USD,,,,,,,,,,,,,,,Replace with single-currency settlement actuals (unadjusted for fixed overhead)
+Template Blank,YOUR-SKU-MID-PRICE,USD,,,,,,,,,,,,,,,Check 2025 US promo fees (playbooks/05-2025-us-promo-fees-quick-ref.md) before enabling Coupons or Deals
+Template Blank,YOUR-SKU-DIFFERENTIATED,USD,,,,,,,,,,,,,,,Stress-test at both steady-state TACoS and 18%-25% launch TACoS before committing PO capital

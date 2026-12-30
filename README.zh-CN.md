@@ -14,13 +14,31 @@
 
 ---
 
+## 按问题找工具（Tool Index）
+
+| 你要解决什么问题？ | 直接打开文件 / 运行命令 |
+| :--- | :--- |
+| 按标准流程从头串一遍选品、算账、投放与周度巡检 | [`guides/step-by-step-guide.zh-CN.md`](guides/step-by-step-guide.zh-CN.md) |
+| 对比 `$18 / $39 / $59.90` 三档客单价的广告前与广告后利润空间（测算示例） | [`templates/worst-case-unit-economics-illustrative.csv`](templates/worst-case-unit-economics-illustrative.csv) |
+| 速查 2025 美国站 Coupon、Deal、PED、Vine、达人对接与联盟基础费率 | [`playbooks/05-2025-us-promo-fees-quick-ref.md`](playbooks/05-2025-us-promo-fees-quick-ref.md) |
+| 算允许最高 CPC、0 单判死点击线、日可测词数、广告后净利或月保本销量 | `python3 scripts/clear_math_calc.py --help` · [`playbooks/01-clear-math-formulas.md`](playbooks/01-clear-math-formulas.md) |
+| 用 7 天归因 + 2 倍点击止损规则本地分流搜索词 CSV | `python3 scripts/ad_search_term_triage.py --input scripts/sample_data/sample_search_terms.csv --price 49.99 --target-acos 0.25` |
+| 核算含税盈亏底线并给新品推广设“借—还”预算上限 | [`templates/unit-economics-and-ad-loan-ledger.csv`](templates/unit-economics-and-ad-loan-ledger.csv) |
+| 排查 8 大隐藏利润暗坑与现金转换周期（CCC） | [`playbooks/02-hidden-profit-leaks-checklist.md`](playbooks/02-hidden-profit-leaks-checklist.md) |
+| 追踪 12 个月同批复购率与累计现金回正点 | [`templates/cohort-repeat-purchase-tracker.csv`](templates/cohort-repeat-purchase-tracker.csv) |
+| 从评论、退货日志与社媒讨论里聚类买家痛点与复购钩子（AI Skill） | [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) |
+| 投广告前按 6 层结构给商品详情页做转化体检（AI Skill） | [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) |
+| 按周做只读明白账与止损复盘（AI Skill） | [`skills/clear-math-weekly-review/SKILL.md`](skills/clear-math-weekly-review/SKILL.md) |
+
+---
+
 ## 核心模块总览
 
 | 模块 | 目录 | 解决什么真实卡点 | 3 秒上手 |
 | :--- | :--- | :--- | :--- |
 | **0. 2027 实战分步指引** | [`guides/`](guides/) | 4 步实战流程 + 2027 零返佣开源工具清单（选品调研 → 盈利与供应链风控 → 冷启动投放 → 日常 AI 巡检与复购）。 | 打开 [`step-by-step-guide.zh-CN.md`](guides/step-by-step-guide.zh-CN.md) |
-| **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 用可复算的公式、8 暗坑体检表、周期飞轮图与术语表，替代凭感觉拍脑袋。 | 打开 [`01-clear-math-formulas.md`](playbooks/01-clear-math-formulas.md) |
-| **2. 经营分析表格模板** | [`templates/`](templates/) | 直接套用单品年度运营 8 表样板、含税盈亏与广告“借—还”台账、12 个月复购追踪表。 | 打开 [`templates/README.md`](templates/README.md) |
+| **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 可复算公式、8 暗坑体检表、周期飞轮图、术语表与 2025 美国站促销费率速查。 | 打开 [`playbooks/README.md`](playbooks/README.md) |
+| **2. 经营分析表格模板** | [`templates/`](templates/) | 直接套用单品年度运营 8 表样板、三档价位压力测算表、含税盈亏与广告“借—还”台账、12 个月复购追踪表。 | 打开 [`templates/README.md`](templates/README.md) |
 | **3. 轻量本地脚本** | [`scripts/`](scripts/) | 零第三方依赖、不连任何店铺 API，一键算 5 条明白账公式并自动分流搜索词 CSV。 | `python3 scripts/clear_math_calc.py --help` |
 | **4. 通用 AI Agent Skills** | [`skills/`](skills/) | 让 AI 承担重复的评论聚类、详情页体检与周度对账，把人的精力留给方向与拍板。 | 将任意 `SKILL.md` 载入你的 AI Agent 工具 |
 
@@ -37,14 +55,17 @@ shifualex/
 │   ├── step-by-step-guide.md                  # 2027 Ecommerce Operations Step-by-Step Guide（英文版）
 │   └── step-by-step-guide.zh-CN.md            # 2027 跨境电商实战分步指引（简体中文版）
 ├── playbooks/
+│   ├── README.md                              # 按问题直达的手册速查索引（中英双语）
 │   ├── 01-clear-math-formulas.md              # 5 条广告明白账公式 + 7 条盈亏底线公式（中英对照）
 │   ├── 02-hidden-profit-leaks-checklist.md    # 8 个隐藏利润暗坑 + 现金流/供应链/合规自查清单
 │   ├── 03-four-cycles-and-flywheel-map.md     # 电商四层周期论 + 排名/内容飞轮速查图谱
-│   └── 04-ecommerce-growth-glossary.md        # 跨境增长与流量核心术语中英速查表
+│   ├── 04-ecommerce-growth-glossary.md        # 跨境增长与流量核心术语中英速查表
+│   └── 05-2025-us-promo-fees-quick-ref.md     # 2025 美国站 Coupon、Deal、PED、Vine 与达人费率速查
 ├── templates/
-│   ├── README.md                              # 3 套表格的使用说明与口径提示
+│   ├── README.md                              # 4 套表格的使用说明与口径提示
 │   ├── unit-economics-and-ad-loan-ledger.csv  # 单品含税盈亏底线 + 流量“借—还”台账模板
 │   ├── cohort-repeat-purchase-tracker.csv     # 12 个月同批复购率与累计现金流回正追踪表
+│   ├── worst-case-unit-economics-illustrative.csv # $18 / $39 / $59.90 三档客单价单品经济压力测算示例
 │   └── single-sku-annual-ops-workbook/        # 单品年度运营 8 表脱敏样板包（含教学模拟示例）
 ├── scripts/
 │   ├── clear_math_calc.py                     # 5 条明白账公式 CLI 与函数库

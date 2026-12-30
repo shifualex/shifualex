@@ -22,3 +22,10 @@ All templates in this directory use UTF-8 CSV or standard `.xlsx` format so they
 ## 3. [`cohort-repeat-purchase-tracker.csv`](cohort-repeat-purchase-tracker.csv)
 - **What it covers**: Shows why mature-marketplace unit economics hinge on repeat purchase. In the 4 illustrative 100-buyer scenarios (`CAC = $18`, `First-Order Contribution = $14`, `Repeat Contribution = $20`), `0%` or `10%` repeat loses money, `20%` breaks even (`$0`), and `30%` generates `+$200` net contribution (`+$2.00` per acquired buyer).
 - **Discipline rule**: Only calculate a window's repeat rate (e.g., 90-day or 365-day) using cohorts that have **fully matured** through that window, and count separate-day repeat orders rather than same-cart multi-unit add-ons.
+
+## 4. [`worst-case-unit-economics-illustrative.csv`](worst-case-unit-economics-illustrative.csv)
+- **What it covers**: Three side-by-side **Illustrative Model / 测算示例** USD pricing tiers (unadjusted for fixed overhead) comparing pre-ad contribution and post-ad net margin across price points:
+  - **`$18.00` Generic**: `$2.70` referral (`15%`), `$4.50` FBA, `$4.50` landed (`25%`), `$0.90` return (`5%`) -> `$5.40` pre-ad (`30.0%`), `$3.60` TACoS (`20%`) -> **`$1.80` net (`10.0%`)**
+  - **`$39.00` Standard**: `$5.85` referral (`15%`), `$6.50` FBA, `$9.75` landed (`25%`), `$1.95` return (`5%`) -> `$14.95` pre-ad (`38.3%`), `$5.85` TACoS (`15%`) -> **`$9.10` net (`23.3%`)**
+  - **`$59.90` Micro-Innovation**: `$8.99` referral (`15%`), `$7.50` FBA, `$12.00` landed (`20%`), `$3.00` return (`5%`) -> `$28.41` pre-ad (`47.4%`), `$7.19` TACoS (`12%`) -> **`$21.22` net (`35.4%`)** *(still `29.4%` net margin at `18%` launch TACoS)*
+- **Paired quick reference**: Check US promo, Deal, Vine, and Creator fees in [`../playbooks/05-2025-us-promo-fees-quick-ref.md`](../playbooks/05-2025-us-promo-fees-quick-ref.md) before applying discounts.
