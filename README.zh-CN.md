@@ -28,6 +28,7 @@
 | 搭一套“慢环定约束 + 快环有界步进调价”的双速广告出价控制架构 | [`playbooks/06-dual-speed-bid-control.md`](playbooks/06-dual-speed-bid-control.md) |
 | 核对 200–500 件小批试单、完整交期、安全库存与补货点（ROP）及出货品控 | [`playbooks/07-supply-chain-and-inventory-checklist.md`](playbooks/07-supply-chain-and-inventory-checklist.md) |
 | 复盘 5 类已淘汰运营旧范式（广告、日报、采集、AI 分层、Listing）与当前替代架构 | [`playbooks/08-evolution-and-retired-patterns.md`](playbooks/08-evolution-and-retired-patterns.md) |
+| 规划从零散对话 AI 到混合过渡期与协同多 Agent 组织的 3 阶段演进与 4 条护栏 | [`playbooks/09-hybrid-agent-org-playbook.md`](playbooks/09-hybrid-agent-org-playbook.md) |
 | 追踪 12 个月同批复购率与累计现金回正点 | [`templates/cohort-repeat-purchase-tracker.csv`](templates/cohort-repeat-purchase-tracker.csv) |
 | 从评论、退货日志与社媒讨论里聚类买家痛点与复购钩子（AI Skill） | [`skills/voc-pain-point-miner/SKILL.md`](skills/voc-pain-point-miner/SKILL.md) |
 | 投广告前按 6 层结构给商品详情页做转化体检（AI Skill） | [`skills/listing-conversion-audit/SKILL.md`](skills/listing-conversion-audit/SKILL.md) |
@@ -46,7 +47,7 @@
 | 模块 | 目录 | 解决什么真实卡点 | 3 秒上手 |
 | :--- | :--- | :--- | :--- |
 | **0. 2027 实战分步指引** | [`guides/`](guides/) | 4 步实战流程 + 2027 零返佣开源工具清单（选品调研 → 盈利与供应链风控 → 冷启动投放 → 日常 AI 巡检与复购）。 | 打开 [`step-by-step-guide.zh-CN.md`](guides/step-by-step-guide.zh-CN.md) |
-| **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 8 份速查手册：可复算公式、8 暗坑与供应链品控清单、周期飞轮图、术语表、2025 美国站促销费率、双速出价架构与运营演进淘汰卡。 | 打开 [`playbooks/README.md`](playbooks/README.md) |
+| **1. 公开知识库骨架** | [`playbooks/`](playbooks/) | 9 份速查手册：可复算公式、8 暗坑与供应链品控清单、周期飞轮图、术语表、2025 美国站促销费率、双速出价架构、运营演进淘汰卡与混合式 AI Agent 组织架构卡。 | 打开 [`playbooks/README.md`](playbooks/README.md) |
 | **2. 经营分析表格模板** | [`templates/`](templates/) | 直接套用单品年度运营 8 表样板、三档价位压力测算表、含税盈亏与广告“借—还”台账、12 个月复购追踪表。 | 打开 [`templates/README.md`](templates/README.md) |
 | **3. 轻量本地脚本** | [`scripts/`](scripts/) | 零第三方依赖、不连任何店铺 API，一键算 5 条明白账公式并自动分流搜索词 CSV。 | `python3 scripts/clear_math_calc.py --help` |
 | **4. 通用 AI Agent Skills** | [`skills/`](skills/) | 9 套独立规范，覆盖 VOC 聚类、详情页体检、Listing 策划、SP/SB/SD 广告分析、周度止损对账、周月报生成、跨境合规审计、弱模型路由与报告视觉排版。 | 将任意 `SKILL.md` 载入你的 AI Agent 工具 |
@@ -72,7 +73,8 @@ shifualex/
 │   ├── 05-2025-us-promo-fees-quick-ref.md     # 2025 美国站 Coupon、Deal、PED、Vine 与达人费率速查
 │   ├── 06-dual-speed-bid-control.md           # 双速广告出价控制架构速查卡（慢环约束 + 快环有界步进）
 │   ├── 07-supply-chain-and-inventory-checklist.md # 小批试单、交期拆解、补货点（ROP）与品控速查清单
-│   └── 08-evolution-and-retired-patterns.md   # 5 类已淘汰运营范式与当前替代架构速查卡
+│   ├── 08-evolution-and-retired-patterns.md   # 5 类已淘汰运营范式与当前替代架构速查卡
+│   └── 09-hybrid-agent-org-playbook.md        # 混合式 AI Agent 组织架构速查卡（三阶段演进蓝图）
 ├── templates/
 │   ├── README.md                              # 4 套表格的使用说明与口径提示
 │   ├── unit-economics-and-ad-loan-ledger.csv  # 单品含税盈亏底线 + 流量“借—还”台账模板

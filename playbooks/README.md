@@ -1,6 +1,6 @@
 # Playbooks Index / 实战速查手册索引
 
-Concise, verifiable reference docs (8 playbooks) for ecommerce unit economics, profit leaks, cycle positioning, terminology, 2025 US promo fees, dual-speed bid control, supply-chain inventory checks, and retired-pattern evolutions.
+Concise, verifiable reference docs (9 playbooks) for ecommerce unit economics, profit leaks, cycle positioning, terminology, 2025 US promo fees, dual-speed bid control, supply-chain inventory checks, retired-pattern evolutions, and hybrid AI agent org architecture.
 
 ---
 
@@ -16,6 +16,7 @@ Concise, verifiable reference docs (8 playbooks) for ecommerce unit economics, p
 | Design a slow-loop vs. fast-loop bounded bid controller with safety guardrails / 搭一套慢环定约束 + 快环有界步进调价的双速出价控制架构 | [`06-dual-speed-bid-control.md`](06-dual-speed-bid-control.md) | [`../skills/amazon-ads-report-analysis/SKILL.md`](../skills/amazon-ads-report-analysis/SKILL.md) |
 | Plan a 200–500 unit test run, full lead time, safety stock, ROP, and supplier QA / 核对 200–500 件小批试单、完整交期、安全库存补货点与出货品控 | [`07-supply-chain-and-inventory-checklist.md`](07-supply-chain-and-inventory-checklist.md) | [`../templates/unit-economics-and-ad-loan-ledger.csv`](../templates/unit-economics-and-ad-loan-ledger.csv) |
 | Review 5 retired ops patterns (ads, reporting, scraping, AI routing, listing) and what replaced them / 复盘 5 类已淘汰运营旧范式与当前替代架构 | [`08-evolution-and-retired-patterns.md`](08-evolution-and-retired-patterns.md) | [`06-dual-speed-bid-control.md`](06-dual-speed-bid-control.md) · [`../skills/weak-model-router/SKILL.md`](../skills/weak-model-router/SKILL.md) |
+| Transition from ad-hoc AI chat to a guarded hybrid & multi-agent ops org (3-stage blueprint) / 规划从零散对话 AI 到混合过渡期与协同多 Agent 组织的 3 阶段演进与 4 条护栏 | [`09-hybrid-agent-org-playbook.md`](09-hybrid-agent-org-playbook.md) | [`../skills/weak-model-router/SKILL.md`](../skills/weak-model-router/SKILL.md) · [`08-evolution-and-retired-patterns.md`](08-evolution-and-retired-patterns.md) · [`06-dual-speed-bid-control.md`](06-dual-speed-bid-control.md) |
 
 ---
 
